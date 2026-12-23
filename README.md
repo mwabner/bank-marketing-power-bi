@@ -52,6 +52,20 @@ Von 45.211 Vorgängen endeten 5.289 mit einem Abschluss (11,70 %). Die Altersgru
 
 Empfohlen wird der **Entscheidungsbaum**, weil seine Regeln nachvollziehbar sind. Er eignet sich zur Priorisierung, nicht zum Ausschluss: Bei der gewählten Einstellung erkennt er nur 195 von 1.058 tatsächlichen Abschlüssen im Testbestand.
 
+## Einblicke in den Bericht
+
+### Überblick
+![Überblick: Vorgänge, Abschlüsse und Abschlussquote im Zeitverlauf](images/seite1-ueberblick.png)
+
+### Kundenprofil
+![Kundenprofil: Abschlussquote nach wählbarem Merkmal, hier Altersgruppe](images/seite2-kundenprofil.png)
+
+### Kampagnenanalyse
+![Kampagnenanalyse: Kontaktanzahl, Ergebnis der Vorkampagne, Gesprächsdauer](images/seite3-kampagnenanalyse.png)
+
+### Ergebnisse Machine Learning
+![Ergebnisse des KNIME-Modellvergleichs](images/seite4-machine-learning.png)
+
 ## Datenqualität und Grenzen
 
 - **Keine Kunden-ID:** Ob eine Person mehrfach vorkommt, ist nicht feststellbar. Deshalb ist von „Vorgängen“ die Rede, und dieselbe Person kann sowohl in Trainings- als auch Testdaten stehen.
