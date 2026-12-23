@@ -1,0 +1,112 @@
+table Dim_Kundenprofil
+	lineageTag: f6cf6ba1-e2cb-4fb4-b6b9-337200de7c39
+
+	column Beruf
+		dataType: string
+		lineageTag: 49d4312f-9474-4f9f-9e19-3af83fad2222
+		summarizeBy: none
+		sourceColumn: Beruf
+
+		annotation SummarizationSetBy = Automatic
+
+	column Familienstand
+		dataType: string
+		lineageTag: 9487ec6f-ce14-4d4e-854d-32699a48fcf3
+		summarizeBy: none
+		sourceColumn: Familienstand
+
+		annotation SummarizationSetBy = Automatic
+
+	column Bildungsabschluss
+		dataType: string
+		lineageTag: cb6017d2-6dcd-4092-88e0-04d37ec81a01
+		summarizeBy: none
+		sourceColumn: Bildungsabschluss
+
+		annotation SummarizationSetBy = Automatic
+
+	column Kreditausfallstatus
+		dataType: string
+		lineageTag: 0f7ef109-f286-4b97-895b-e5113dd6098a
+		summarizeBy: none
+		sourceColumn: Kreditausfallstatus
+
+		annotation SummarizationSetBy = Automatic
+
+	column Wohnungsbaukredit
+		dataType: string
+		lineageTag: f7ed799a-33be-47f9-a4a5-a819b3525435
+		summarizeBy: none
+		sourceColumn: Wohnungsbaukredit
+
+		annotation SummarizationSetBy = Automatic
+
+	column Privatkredit
+		dataType: string
+		lineageTag: 32e7c60a-4463-47b0-bd16-257e2f749304
+		summarizeBy: none
+		sourceColumn: Privatkredit
+
+		annotation SummarizationSetBy = Automatic
+
+	column Kontaktkanal
+		dataType: string
+		lineageTag: c36da278-1320-4157-83fe-8b37b7fdbd9c
+		summarizeBy: none
+		sourceColumn: Kontaktkanal
+
+		annotation SummarizationSetBy = Automatic
+
+	column kundenprofil_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a5e4e653-a4f0-4455-ab22-54b07f0935fe
+		summarizeBy: none
+		sourceColumn: kundenprofil_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Altersgruppe
+		dataType: string
+		lineageTag: ca9b04ae-2efd-45b3-b622-d3e3a543ccb7
+		summarizeBy: none
+		sourceColumn: Altersgruppe
+
+		annotation SummarizationSetBy = Automatic
+
+	column Kontostandsgruppe
+		dataType: string
+		lineageTag: 5cbd5d2f-b71d-4352-8cd5-0783a09fef89
+		summarizeBy: none
+		sourceColumn: Kontostandsgruppe
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Kundenprofil = m
+		mode: import
+		source =
+				let
+				    Quelle = bank_aufbereitet_original,
+				    #"Andere entfernte Spalten" = Table.SelectColumns(Quelle,{"age", "job", "marital", "education", "default", "balance", "housing", "loan", "contact"}),
+				    #"Entfernte Duplikate" = Table.Distinct(#"Andere entfernte Spalten"),
+				    #"Hinzugefügte bedingte Spalte" = Table.AddColumn(#"Entfernte Duplikate", "age_grp", each if [age] <= 29 then "18-29 Jahre" else if [age] <= 39 then "30-39 Jahre" else if [age] <= 49 then "40-49 Jahre" else if [age] <= 59 then "50-59 Jahre" else "60+ Jahre"),
+				    #"age_grp erstellt_bedinge Spalte" = Table.ReorderColumns(#"Hinzugefügte bedingte Spalte",{"age", "age_grp", "job", "marital", "education", "default", "balance", "housing", "loan", "contact"}),
+				    #"balance_grp erstellt_bedingte Spalte" = Table.AddColumn(#"age_grp erstellt_bedinge Spalte", "balance_grp", each if [balance] < 0 then "1 - negativ" else if [balance] <= 500 then "2 - gering" else if [balance] <= 2000 then "3 - mittel" else if [balance] <= 5000 then "4 - hoch" else "5 - sehr hoch"),
+				    #"Neu angeordnete Spalten" = Table.ReorderColumns(#"balance_grp erstellt_bedingte Spalte",{"age", "age_grp", "job", "marital", "education", "default", "balance", "balance_grp", "housing", "loan", "contact"}),
+				    #"Entfernte Spalten" = Table.RemoveColumns(#"Neu angeordnete Spalten",{"age", "balance"}),
+				    #"Entfernte Duplikate1" = Table.Distinct(#"Entfernte Spalten"),
+				    #"Hinzugefügter Index" = Table.AddIndexColumn(#"Entfernte Duplikate1", "Index", 1, 1, Int64.Type),
+				    #"Neu angeordnete Spalten1" = Table.ReorderColumns(#"Hinzugefügter Index",{"Index", "age_grp", "job", "marital", "education", "default", "balance_grp", "housing", "loan", "contact"}),
+				    #"Umbenannte Spalten" = Table.RenameColumns(#"Neu angeordnete Spalten1",{{"Index", "kundenprofil_id"}}),
+				    #"Neu angeordnete Spalten2" = Table.ReorderColumns(#"Umbenannte Spalten",{"kundenprofil_id", "age_grp", "balance_grp", "job", "marital", "education", "default", "housing", "loan", "contact"}),
+				    #"Umbenannte Spalten1" = Table.RenameColumns(#"Neu angeordnete Spalten2",{{"age_grp", "Altersgruppe"}, {"balance_grp", "Kontostandsgruppe"}, {"contact", "Kontaktkanal"}, {"default", "Kreditausfallstatus"}, {"education", "Bildungsabschluss"}, {"housing", "Wohnungsbaukredit"}, {"job", "Beruf"}, {"loan", "Privatkredit"}, {"marital", "Familienstand"}})
+				in
+				    #"Umbenannte Spalten1"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

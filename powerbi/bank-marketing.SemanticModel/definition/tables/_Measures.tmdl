@@ -1,0 +1,141 @@
+table _Measures
+	lineageTag: 3919b59b-fb9d-4365-b170-aa4359f99076
+
+	measure Vorgänge =
+			
+			COUNTROWS ( 'Fact_Kampagne' )
+		formatString: #,0
+		lineageTag: b7465cd2-e736-428e-acbb-b2119584bdbd
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure Abschlüsse =
+			
+			COALESCE (
+			    CALCULATE (
+			        [Vorgänge],
+			        KEEPFILTERS ( 'Fact_Kampagne'[y] = "yes" )
+			    ),
+			    0
+			)
+		formatString: #,0
+		lineageTag: b7d2a4d6-1dae-4f1c-b3cd-3467ff303e4b
+
+	measure 'Vorgänge ohne Abschluss' =
+			
+			COALESCE (
+			    CALCULATE (
+			        [Vorgänge],
+			        KEEPFILTERS ( 'Fact_Kampagne'[y] = "no" )
+			    ),
+			    0
+			)
+		formatString: 0
+		lineageTag: 35fd5bc8-69a5-4649-b526-380ae4f0299f
+
+	measure Abschlussquote =
+			
+			DIVIDE ( [Abschlüsse], [Vorgänge] )
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: 477acd29-f653-4ded-bb66-82859410e9b6
+
+	measure 'Vorgänge mit früherem Kampagnenkontakt' =
+			
+			COALESCE (
+			    CALCULATE (
+			        [Vorgänge],
+			        KEEPFILTERS ( 'Dim_Historie'[previous] > 0 )
+			    ),
+			    0
+			)
+		formatString: 0
+		lineageTag: ebd42964-4459-4ae2-b122-c99f92e0eb71
+
+	measure 'Vorgänge ohne früheren Kampagnenkontakt' =
+			
+			COALESCE (
+			    CALCULATE (
+			        [Vorgänge],
+			        KEEPFILTERS ( 'Dim_Historie'[previous] = 0 )
+			    ),
+			    0
+			)
+		formatString: 0
+		lineageTag: c0cb0033-f2af-40c3-aed2-db1427415f60
+
+	measure 'Anteil mit früherem Kampagnenkontakt' =
+			
+			DIVIDE ( [Vorgänge mit früherem Kampagnenkontakt], [Vorgänge] )
+		lineageTag: 3cc38177-1cbc-4188-975e-28c4a6a6347d
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Durchschnittl. Kampagnenkontakte je Vorgang' =
+			
+			AVERAGE ( 'Fact_Kampagne'[campaign] )
+		lineageTag: 28ce801a-15bb-4bff-95ba-8885d29ff66a
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Median Gesprächsdauer in Sek.' =
+			
+			MEDIAN ( 'Fact_Kampagne'[duration] )
+		lineageTag: b4100083-1017-4d0d-8395-c0bbc7d69883
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Durchschnittl. Gesprächsdauer in Sek.' =
+			
+			AVERAGE ( 'Fact_Kampagne'[duration] )
+		lineageTag: b5c6a797-b04d-4cd6-9f70-b8c6e6747749
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Median Kontostand' =
+			
+			MEDIAN ( 'Fact_Kampagne'[balance] )
+		formatString: #,0\ "€";-#,0\ "€";#,0\ "€"
+		lineageTag: 10175f7b-ff15-4b36-ad01-fb2c3e8bf584
+
+	measure 'Durchschnittl. Tage seit früherem Kampagnenkontakt' =
+			
+			CALCULATE (
+			    AVERAGE ( 'Fact_Kampagne'[pdays] ),
+			    KEEPFILTERS ( 'Fact_Kampagne'[pdays] >= 0 )
+			)
+		lineageTag: 28e39409-e2da-484f-a7b1-9a7fedd6f0d0
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Durchschnittsalter =
+			
+			Average('Fact_Kampagne'[age])
+		lineageTag: 918a679d-6749-4f09-b7b4-1c999d081e9f
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Durchschnittl. Kontostand' =
+			
+			Average ( 'Fact_Kampagne'[balance] )
+		lineageTag: a502fd71-a477-44dc-8aa4-8b0f9fbd7803
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Anzahl Kampagnenkontakte' =
+			
+			SUM(Fact_Kampagne[campaign])
+		formatString: 0
+		lineageTag: 0cb48262-0ea8-48de-ae7b-b96f924bc7a4
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Quelle = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#"Spalte ""1""" = _t]),
+				    #"Geänderter Typ" = Table.TransformColumnTypes(Quelle,{{"Spalte ""1""", type text}}),
+				    #"Entfernte Spalten" = Table.RemoveColumns(#"Geänderter Typ",{"Spalte ""1"""})
+				in
+				    #"Entfernte Spalten"
+
+	annotation PBI_ResultType = Table
+

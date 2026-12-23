@@ -1,0 +1,144 @@
+table Fact_Kampagne
+	lineageTag: 7fb26c4b-a124-46d7-8fa3-eb51c5322d37
+
+	column Vorgang_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 40ec8717-5f6f-4e06-a70d-8130dc7996bf
+		summarizeBy: sum
+		sourceColumn: Vorgang_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column age
+		dataType: int64
+		formatString: 0
+		lineageTag: 47c9f069-327f-4e4c-bf96-5bcac8751d5e
+		summarizeBy: sum
+		sourceColumn: age
+
+		annotation SummarizationSetBy = Automatic
+
+	column balance
+		dataType: int64
+		formatString: 0
+		lineageTag: d68db639-39e9-4eaa-a280-41c81a1b292e
+		summarizeBy: sum
+		sourceColumn: balance
+
+		annotation SummarizationSetBy = Automatic
+
+	column date
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 71befade-efbd-4516-b955-74101a0b6f53
+		summarizeBy: none
+		sourceColumn: date
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column duration
+		dataType: int64
+		formatString: 0
+		lineageTag: 8cf08056-5216-4876-8394-ba9f272bc8ee
+		summarizeBy: sum
+		sourceColumn: duration
+
+		annotation SummarizationSetBy = Automatic
+
+	column campaign
+		dataType: int64
+		formatString: 0
+		lineageTag: ca015d86-6779-49a2-bf7d-36ee4d8eb8e2
+		summarizeBy: sum
+		sourceColumn: campaign
+
+		annotation SummarizationSetBy = Automatic
+
+	column pdays
+		dataType: int64
+		formatString: 0
+		lineageTag: 9655184e-53b5-4593-b3cb-595c900d9ad4
+		summarizeBy: sum
+		sourceColumn: pdays
+
+		annotation SummarizationSetBy = Automatic
+
+	column y
+		dataType: string
+		lineageTag: 8e64eefc-93ff-4cfd-a321-19563e89ec4f
+		summarizeBy: none
+		sourceColumn: y
+
+		annotation SummarizationSetBy = Automatic
+
+	column historie_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 36ee21f7-4af2-4907-969e-931e9a4b6e63
+		summarizeBy: none
+		sourceColumn: historie_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Kundenprofil_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 07fbfe43-ed50-4d52-a837-01d19bac51e4
+		summarizeBy: none
+		sourceColumn: Kundenprofil_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column campaign_grp
+		dataType: string
+		lineageTag: bba69817-a71b-4304-8c6b-71bde9e4e897
+		summarizeBy: none
+		sourceColumn: campaign_grp
+
+		annotation SummarizationSetBy = Automatic
+
+	column J/N = IF(Fact_Kampagne[y]="yes","Ja","Nein")
+		lineageTag: 1e16e14e-9af9-420b-b741-78ca444f9d2d
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Fact_Kampagne = m
+		mode: import
+		source =
+				let
+				    Quelle = bank_aufbereitet_original,
+				    #"Zusammengeführte Abfragen" = Table.NestedJoin(Quelle, {"previous", "poutcome"}, Dim_Historie, {"previous", "poutcome"}, "Dim_Historie", JoinKind.LeftOuter),
+				    #"Erweiterte Dim_Historie" = Table.ExpandTableColumn(#"Zusammengeführte Abfragen", "Dim_Historie", {"historie_id"}, {"historie_id"}),
+				    #"Entfernte Spalten" = Table.RemoveColumns(#"Erweiterte Dim_Historie",{"previous", "poutcome"}),
+				    #"Hinzugefügte bedingte Spalte" = Table.AddColumn(#"Entfernte Spalten", "age_grp", each if [age] <= 29 then "18-29 Jahre" else if [age] <= 39 then "30-39 Jahre" else if [age] <= 49 then "40-49 Jahre" else if [age] <= 59 then "50-59 Jahre" else "60+ Jahre"),
+				    #"Neu angeordnete Spalten" = Table.ReorderColumns(#"Hinzugefügte bedingte Spalte",{"Vorgang_id", "age", "age_grp", "job", "marital", "education", "default", "balance", "housing", "loan", "contact", "date", "duration", "campaign", "pdays", "y", "historie_id"}),
+				    #"Hinzugefügte bedingte Spalte1" = Table.AddColumn(#"Neu angeordnete Spalten", "balance_grp", each if [balance] < 0 then "1 - negativ" else if [balance] <= 500 then "2 - gering" else if [balance] <= 2000 then "3 - mittel" else if [balance] <= 5000 then "4 - hoch" else "5 - sehr hoch"),
+				    #"Neu angeordnete Spalten1" = Table.ReorderColumns(#"Hinzugefügte bedingte Spalte1",{"Vorgang_id", "age", "age_grp", "job", "marital", "education", "default", "balance", "balance_grp", "housing", "loan", "contact", "date", "duration", "campaign", "pdays", "y", "historie_id"}),
+				    #"Zusammengeführte Abfragen1" = Table.NestedJoin(#"Neu angeordnete Spalten1", {"age_grp", "balance_grp", "job", "marital", "education", "default", "housing", "loan", "contact"}, Dim_Kundenprofil, {"Altersgruppe", "Kontostandsgruppe", "Beruf", "Familienstand", "Bildungsabschluss", "Kreditausfallstatus", "Wohnungsbaukredit", "Privatkredit", "Kontaktkanal"}, "Dim_Kundenprofil", JoinKind.LeftOuter),
+				    #"Erweiterte Dim_Kundenprofil" = Table.ExpandTableColumn(#"Zusammengeführte Abfragen1", "Dim_Kundenprofil", {"kundenprofil_id"}, {"kundenprofil_id"}),
+				    #"Entfernte Spalten1" = Table.RemoveColumns(#"Erweiterte Dim_Kundenprofil",{"age_grp", "job", "marital", "education", "default", "balance_grp", "housing", "loan", "contact"}),
+				    #"Hinzugefügte bedingte Spalte2" = Table.AddColumn(#"Entfernte Spalten1", "campaign_grp", each if [campaign] <= 1 then "1 Kontaktversuch" else if [campaign] <= 3 then "2-3 Kontaktversuche" else if [campaign] <= 5 then "4-5 Kontaktversuche" else "6+ Kontaktversuche"),
+				    #"Neu angeordnete Spalten2" = Table.ReorderColumns(#"Hinzugefügte bedingte Spalte2",{"Vorgang_id", "age", "balance", "date", "duration", "campaign", "campaign_grp", "pdays", "y", "historie_id", "kundenprofil_id"}),
+				    #"Umbenannte Spalten" = Table.RenameColumns(#"Neu angeordnete Spalten2",{{"kundenprofil_id", "Kundenprofil_id"}})
+				in
+				    #"Umbenannte Spalten"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,55 @@
+table 'Merkmal auswählen'
+	lineageTag: bfc61239-422d-485d-9c28-f2382d736779
+
+	column 'Merkmal auswählen'
+		lineageTag: e1bba70a-0884-4186-8806-2f1ef9d97fb9
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Merkmal auswählen Reihenfolge'
+
+		relatedColumnDetails
+			groupByColumn: 'Merkmal auswählen Felder'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Merkmal auswählen Felder'
+		isHidden
+		lineageTag: c82eba71-d323-46c1-b7e0-1f82474e201b
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Merkmal auswählen Reihenfolge'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Merkmal auswählen Reihenfolge'
+		isHidden
+		formatString: 0
+		lineageTag: 47234fd9-3920-41c9-b459-512033e114cf
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Merkmal auswählen' = calculated
+		mode: import
+		source =
+				{
+				    ("Altersgruppe", NAMEOF('Dim_Kundenprofil'[Altersgruppe]), 0),
+				    ("Beruf", NAMEOF('Dim_Kundenprofil'[Beruf]), 1),
+				    ("Bildungsabschluss", NAMEOF('Dim_Kundenprofil'[Bildungsabschluss]), 2),
+				    ("Familienstand", NAMEOF('Dim_Kundenprofil'[Familienstand]), 3),
+				    ("Kontaktkanal", NAMEOF('Dim_Kundenprofil'[Kontaktkanal]), 4),
+				    ("Kontostandsgruppe", NAMEOF('Dim_Kundenprofil'[Kontostandsgruppe]), 5),
+				    ("Kreditausfallstatus", NAMEOF('Dim_Kundenprofil'[Kreditausfallstatus]), 6),
+				    ("Privatkredit", NAMEOF('Dim_Kundenprofil'[Privatkredit]), 7),
+				    ("Wohnungsbaukredit", NAMEOF('Dim_Kundenprofil'[Wohnungsbaukredit]), 8)
+				}
+
+	annotation PBI_Id = 6e8e302c0f774aeab8d8be4e63d13ef7
+

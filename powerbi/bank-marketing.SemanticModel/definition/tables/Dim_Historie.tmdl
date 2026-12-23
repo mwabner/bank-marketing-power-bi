@@ -1,0 +1,69 @@
+table Dim_Historie
+	lineageTag: 18acdc0a-3810-4501-a7a0-ec8b01916eaf
+
+	column historie_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 81106175-66bb-4377-9869-587ca42a45be
+		summarizeBy: none
+		sourceColumn: historie_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column previous
+		dataType: int64
+		formatString: 0
+		lineageTag: 99fdf471-8776-466f-94d5-08a493e772c0
+		summarizeBy: none
+		sourceColumn: previous
+
+		annotation SummarizationSetBy = Automatic
+
+	column poutcome
+		dataType: string
+		lineageTag: de0dac28-cfe4-440d-bea5-5b7d04cc7473
+		summarizeBy: none
+		sourceColumn: poutcome
+
+		annotation SummarizationSetBy = Automatic
+
+	column Kundenstatus
+		dataType: string
+		lineageTag: f3da4ec5-f804-4d39-a9f8-42ee2e553949
+		summarizeBy: none
+		sourceColumn: Kundenstatus
+
+		annotation SummarizationSetBy = Automatic
+
+	column poutcome_de
+		dataType: string
+		lineageTag: 036160b2-e1b9-4338-a2da-856d56fd8e40
+		summarizeBy: none
+		sourceColumn: poutcome_de
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Historie = m
+		mode: import
+		source =
+				let
+				    Quelle = bank_aufbereitet_original,
+				    #"Andere entfernte Spalten" = Table.SelectColumns(Quelle,{"previous", "poutcome"}),
+				    #"Entfernte Duplikate" = Table.Distinct(#"Andere entfernte Spalten"),
+				    #"Hinzugefügter Index" = Table.AddIndexColumn(#"Entfernte Duplikate", "Index", 1, 1, Int64.Type),
+				    #"Neu angeordnete Spalten" = Table.ReorderColumns(#"Hinzugefügter Index",{"Index", "previous", "poutcome"}),
+				    #"Umbenannte Spalten" = Table.RenameColumns(#"Neu angeordnete Spalten",{{"Index", "historie_id"}}),
+				    #"Hinzugefügte bedingte Spalte" = Table.AddColumn(#"Umbenannte Spalten", "Kundenstatus", each if [previous] > 0 then "Vorgang mit früherem Kundenkontakt" else "Vorgang ohne frühren Kundenkontakt"),
+				    #"Zusammengeführte Abfragen" = Table.NestedJoin(#"Hinzugefügte bedingte Spalte", {"poutcome"}, Dim_Uebersetzung_Historie, {"Englisch"}, "Dim_Uebersetzung_Historie", JoinKind.LeftOuter),
+				    #"Erweiterte Dim_Uebersetzung_Historie" = Table.ExpandTableColumn(#"Zusammengeführte Abfragen", "Dim_Uebersetzung_Historie", {"Deutsch"}, {"Dim_Uebersetzung_Historie.Deutsch"}),
+				    #"Umbenannte Spalten1" = Table.RenameColumns(#"Erweiterte Dim_Uebersetzung_Historie",{{"Dim_Uebersetzung_Historie.Deutsch", "poutcome_de"}})
+				in
+				    #"Umbenannte Spalten1"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

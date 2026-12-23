@@ -1,0 +1,28 @@
+expression bank_aufbereitet_original =
+		let
+		    Quelle = Excel.Workbook(File.Contents("C:\IHK_Abschlussprojekt\Daten\bank-full-with-year-aufbereitet.xlsx"), null, true),
+		    #"bank-full-with-year_Sheet" = Quelle{[Item="bank-full-with-year",Kind="Sheet"]}[Data],
+		    #"Höher gestufte Header" = Table.PromoteHeaders(#"bank-full-with-year_Sheet", [PromoteAllScalars=true]),
+		    #"Geänderter Typ" = Table.TransformColumnTypes(#"Höher gestufte Header",{{"Vorgang_id", Int64.Type}, {"age", Int64.Type}, {"job", type text}, {"marital", type text}, {"education", type text}, {"default", type text}, {"balance", Int64.Type}, {"housing", type text}, {"loan", type text}, {"contact", type text}, {"day", Int64.Type}, {"month", type text}, {"year", Int64.Type}, {"date", type date}, {"duration", Int64.Type}, {"campaign", Int64.Type}, {"pdays", Int64.Type}, {"previous", Int64.Type}, {"poutcome", type text}, {"y", type text}}),
+		    #"Entfernte Spalten" = Table.RemoveColumns(#"Geänderter Typ",{"day", "month", "year"})
+		in
+		    #"Entfernte Spalten"
+	lineageTag: 886df985-4420-4e13-83cd-9d11e541a00a
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
+expression Dim_Uebersetzung_Historie =
+		let
+		    Quelle = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i45WKi5NTk4tLlbSUXItSsvPSVeK1YlW8i/JSC0CCjnmpaQWpYKF0hIzc0qBbB0l38zi4lSE2tK87Lz88jygRGheUmp2Yl5eiVJsLAA=", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Englisch = _t, Deutsch = _t]),
+		    #"Geänderter Typ" = Table.TransformColumnTypes(Quelle,{{"Englisch", type text}, {"Deutsch", type text}}),
+		    #"Ersetzter Wert" = Table.ReplaceValue(#"Geänderter Typ","Other","other",Replacer.ReplaceText,{"Englisch"})
+		in
+		    #"Ersetzter Wert"
+	lineageTag: e75b1f5f-ddef-4c72-8ed6-486679220142
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

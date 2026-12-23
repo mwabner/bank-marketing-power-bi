@@ -1,0 +1,3691 @@
+cultureInfo de-DE
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "datumstabelle": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Datumstabelle"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "datumstabelle": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "datumstabelle.date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Datumstabelle",
+			          "ConceptualProperty": "Date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "date": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "datumstabelle.jahr": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Datumstabelle",
+			          "ConceptualProperty": "Jahr"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "jahr": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "datumstabelle.monat": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Datumstabelle",
+			          "ConceptualProperty": "Monat"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "monat": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "datumstabelle.monatsnr": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Datumstabelle",
+			          "ConceptualProperty": "Monatsnr"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "monatsnr": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "datumstabelle.jahr_monat": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Datumstabelle",
+			          "ConceptualProperty": "JahrMonat"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "jahr monat": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "JahrMonat": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "datumstabelle.quartal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Datumstabelle",
+			          "ConceptualProperty": "Quartal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "quartal": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "datumstabelle.wochentag": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Datumstabelle",
+			          "ConceptualProperty": "Wochentag"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "wochentag": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "datumstabelle.wochentagsnr": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Datumstabelle",
+			          "ConceptualProperty": "Wochentagsnr"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "wochentagsnr": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "datumstabelle.date_hierarchie": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Datumstabelle",
+			          "Hierarchy": "Date Hierarchie"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "date hierarchie": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "moment hierarchie": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "period hierarchie": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "datumstabelle.date_hierarchie.date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Datumstabelle",
+			          "Hierarchy": "Date Hierarchie",
+			          "HierarchyLevel": "Date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "date": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "datumstabelle.date_hierarchie.jahr": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Datumstabelle",
+			          "Hierarchy": "Date Hierarchie",
+			          "HierarchyLevel": "Jahr"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "jahr": {
+			            "State": "Generated"
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "datumstabelle.date_hierarchie.monat": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Datumstabelle",
+			          "Hierarchy": "Date Hierarchie",
+			          "HierarchyLevel": "Monat"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "monat": {
+			            "State": "Generated"
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "datumstabelle.date_hierarchie.wochentag": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Datumstabelle",
+			          "Hierarchy": "Date Hierarchie",
+			          "HierarchyLevel": "Wochentag"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "wochentag": {
+			            "State": "Generated"
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "fact_kampagne": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Kampagne"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fact kampagne": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Fact_Kampagne": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_kampagne.vorgang_id": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Kampagne",
+			          "ConceptualProperty": "Vorgang_id"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "vorgang id": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Vorgang_id": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "vorgang identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "vorgang identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "vorgang identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "vorgang credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "fact_kampagne.age": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Kampagne",
+			          "ConceptualProperty": "age"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "age": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "oldness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "stage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "phase": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "era": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "epoch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "fact_kampagne.balance": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Kampagne",
+			          "ConceptualProperty": "balance"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "balance": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "equilibrium": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "stability": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "steadiness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "poise": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "weighing scale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "fact_kampagne.date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Kampagne",
+			          "ConceptualProperty": "date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "date": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "fact_kampagne.duration": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Kampagne",
+			          "ConceptualProperty": "duration"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "duration": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "length": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "extent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "interval": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "spell": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "fact_kampagne.campaign": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Kampagne",
+			          "ConceptualProperty": "campaign"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "campaign": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "movement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "operation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "promotion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "crusade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "drive": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "fight": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "battle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "war": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "fact_kampagne.pday": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Kampagne",
+			          "ConceptualProperty": "pdays"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "pday": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_kampagne.y": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Kampagne",
+			          "ConceptualProperty": "y"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "y": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_kampagne.historie_id": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Kampagne",
+			          "ConceptualProperty": "historie_id"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "historie id": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "historie_id": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "historie identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "historie identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "historie identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "historie credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "fact_kampagne.kundenprofil_id": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Kampagne",
+			          "ConceptualProperty": "Kundenprofil_id"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "kundenprofil id": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Kundenprofil_id": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "kundenprofil identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "kundenprofil identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "kundenprofil identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "kundenprofil credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "fact_kampagne.campaign_grp": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Kampagne",
+			          "ConceptualProperty": "campaign_grp"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "campaign grp": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "campaign_grp": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_historie": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Historie"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim historie": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Dim_Historie": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_historie.historie_id": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Historie",
+			          "ConceptualProperty": "historie_id"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "historie id": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "historie_id": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "historie identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "historie identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "historie identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "historie credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "dim_historie.previous": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Historie",
+			          "ConceptualProperty": "previous"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "previous": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "preceding": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "prior": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "former": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "aforementioned": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "forgoing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "foregoing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "erstwhile": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "dim_historie.poutcome": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Historie",
+			          "ConceptualProperty": "poutcome"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "poutcome": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_historie.kundenstatus": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Historie",
+			          "ConceptualProperty": "Kundenstatus"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kundenstatus": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_kundenprofil": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Kundenprofil"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim kundenprofil": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Dim_Kundenprofil": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_kundenprofil.beruf": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Kundenprofil",
+			          "ConceptualProperty": "Beruf"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "beruf": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_kundenprofil.familienstand": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Kundenprofil",
+			          "ConceptualProperty": "Familienstand"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "familienstand": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_kundenprofil.bildungsabschluss": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Kundenprofil",
+			          "ConceptualProperty": "Bildungsabschluss"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "bildungsabschluss": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_kundenprofil.kreditausfallstatus": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Kundenprofil",
+			          "ConceptualProperty": "Kreditausfallstatus"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kreditausfallstatus": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_kundenprofil.wohnungsbaukredit": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Kundenprofil",
+			          "ConceptualProperty": "Wohnungsbaukredit"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "wohnungsbaukredit": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_kundenprofil.privatkredit": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Kundenprofil",
+			          "ConceptualProperty": "Privatkredit"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "privatkredit": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_kundenprofil.kontaktkanal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Kundenprofil",
+			          "ConceptualProperty": "Kontaktkanal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kontaktkanal": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_kundenprofil.kundenprofil_id": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Kundenprofil",
+			          "ConceptualProperty": "kundenprofil_id"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "kundenprofil id": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "kundenprofil_id": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "kundenprofil identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "kundenprofil identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "kundenprofil identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "kundenprofil credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "dim_kundenprofil.altersgruppe": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Kundenprofil",
+			          "ConceptualProperty": "Altersgruppe"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "altersgruppe": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_kundenprofil.kontostandsgruppe": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Kundenprofil",
+			          "ConceptualProperty": "Kontostandsgruppe"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kontostandsgruppe": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_measure": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "_ degree": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "_ quantity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "_ quota": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "_ extent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "_ amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "_ portion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "_ ration": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "_ size": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.vorgänge": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Vorgänge"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "vorgänge": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.abschlüsse": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Abschlüsse"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "abschlüsse": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.vorgänge_ohne_abschluss": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Vorgänge ohne Abschluss"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "vorgänge ohne abschluss": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.abschlussquote": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Abschlussquote"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "abschlussquote": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.vorgänge_mit_früherem_kampagnenkontakt": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Vorgänge mit früherem Kampagnenkontakt"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "vorgänge mit früherem kampagnenkontakt": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.vorgänge_ohne_früheren_kampagnenkontakt": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Vorgänge ohne früheren Kampagnenkontakt"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "vorgänge ohne früheren kampagnenkontakt": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.anteil_mit_früherem_kampagnenkontakt": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Anteil mit früherem Kampagnenkontakt"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "anteil mit früherem kampagnenkontakt": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.durchschnittl__kampagnenkontakte_je_vorgang": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Durchschnittl. Kampagnenkontakte je Vorgang"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "durchschnittl. kampagnenkontakte je vorgang": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Ø Kontaktversuche je Vorgang": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.median_gesprächsdauer_in_sek_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Median Gesprächsdauer in Sek."
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "median gesprächsdauer in sek.": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.durchschnittl__gesprächsdauer_in_sek_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Durchschnittl. Gesprächsdauer in Sek."
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "durchschnittl. gesprächsdauer in sek.": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Ø Gesprächsdauer in Sek.": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.median_kontostand": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Median Kontostand"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "median kontostand": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.durchschnittl__tage_seit_früherem_kampagnenkontakt": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Durchschnittl. Tage seit früherem Kampagnenkontakt"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "durchschnittl. tage seit früherem kampagnenkontakt": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.durchschnittsalter": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Durchschnittsalter"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "durchschnittsalter": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.durchschnittl__kontostand": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Durchschnittl. Kontostand"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "durchschnittl. kontostand": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Ø Kontostand": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.anzahl_kampagnenkontakte": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Anzahl Kampagnenkontakte"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "anzahl kampagnenkontakte": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "merkmal_auswählen": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Merkmal auswählen"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "merkmal auswählen": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "merkmal_auswählen.merkmal_auswählen": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Merkmal auswählen",
+			          "ConceptualProperty": "Merkmal auswählen"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "merkmal auswählen": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "merkmal auswählen name": {
+			            "State": "Generated"
+			          }
+			        }
+			      ],
+			      "NameType": "Name"
+			    },
+			    "merkmal_auswählen.merkmal_auswählen_felder": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Merkmal auswählen",
+			          "ConceptualProperty": "Merkmal auswählen Felder"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "merkmal auswählen felder": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "merkmal_auswählen.merkmal_auswählen_reihenfolge": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Merkmal auswählen",
+			          "ConceptualProperty": "Merkmal auswählen Reihenfolge"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "merkmal auswählen reihenfolge": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_kampagne.j_n": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Kampagne",
+			          "ConceptualProperty": "J/N"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "j/n": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "j": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "j n": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "n": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "dim_historie.poutcome_de": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Historie",
+			          "ConceptualProperty": "poutcome_de"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "poutcome de": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "poutcome_de": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "fact_kampagne_has_dim_historie": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "dim_historie": {
+			          "Target": {
+			            "Entity": "dim_historie"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "dim_historie"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_dim_histories"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_historie"
+			            },
+			            "Object": {
+			              "Role": "fact_kampagne"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_histories_have_fact_kampagnes"
+			        }
+			      ]
+			    },
+			    "dim_historie_has_poutcome_de": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Historie"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_historie": {
+			          "Target": {
+			            "Entity": "dim_historie"
+			          }
+			        },
+			        "dim_historie.poutcome_de": {
+			          "Target": {
+			            "Entity": "dim_historie.poutcome_de"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_historie"
+			            },
+			            "Object": {
+			              "Role": "dim_historie.poutcome_de"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_histories_have_poutcome_de"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_j_n": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "fact_kampagne.j_n": {
+			          "Target": {
+			            "Entity": "fact_kampagne.j_n"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "fact_kampagne.j_n"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_j_Ns"
+			        }
+			      ]
+			    },
+			    "merkmal_auswählen_has_merkmal_auswählen": {
+			      "Binding": {
+			        "ConceptualEntity": "Merkmal auswählen"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "merkmal_auswählen": {
+			          "Target": {
+			            "Entity": "merkmal_auswählen"
+			          }
+			        },
+			        "merkmal_auswählen.merkmal_auswählen": {
+			          "Target": {
+			            "Entity": "merkmal_auswählen.merkmal_auswählen"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "merkmal_auswählen"
+			            },
+			            "Object": {
+			              "Role": "merkmal_auswählen.merkmal_auswählen"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "merkmal_auswählens_have_merkmal_auswählens"
+			        },
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "merkmal_auswählen"
+			            },
+			            "Name": {
+			              "Role": "merkmal_auswählen.merkmal_auswählen"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "merkmal_auswählens_are_names_IDs_of_merkmal_auswählens"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_entity__measure_anzahl_kampagnenkontakte": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "entity__measure.anzahl_kampagnenkontakte": {
+			          "Target": {
+			            "Entity": "entity__measure.anzahl_kampagnenkontakte"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.anzahl_kampagnenkontakte"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_anzahl_kampagnenkontakte"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_entity__measure_durchschnittl__kontostand": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "entity__measure.durchschnittl__kontostand": {
+			          "Target": {
+			            "Entity": "entity__measure.durchschnittl__kontostand"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.durchschnittl__kontostand"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_durchschnittl__kontostand"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_entity__measure_durchschnittsalter": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "entity__measure.durchschnittsalter": {
+			          "Target": {
+			            "Entity": "entity__measure.durchschnittsalter"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.durchschnittsalter"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_durchschnittsalter"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_entity__measure_durchschnittl__tage_seit_früherem_kampagnenkontakt": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "entity__measure.durchschnittl__tage_seit_früherem_kampagnenkontakt": {
+			          "Target": {
+			            "Entity": "entity__measure.durchschnittl__tage_seit_früherem_kampagnenkontakt"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.durchschnittl__tage_seit_früherem_kampagnenkontakt"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_durchschnittl__tage_seit_früherem_kampagnenkontakt"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_entity__measure_median_kontostand": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "entity__measure.median_kontostand": {
+			          "Target": {
+			            "Entity": "entity__measure.median_kontostand"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.median_kontostand"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_median_kontostand"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_entity__measure_durchschnittl__gesprächsdauer_in_sek_": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "entity__measure.durchschnittl__gesprächsdauer_in_sek_": {
+			          "Target": {
+			            "Entity": "entity__measure.durchschnittl__gesprächsdauer_in_sek_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.durchschnittl__gesprächsdauer_in_sek_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_durchschnittl__gesprächsdauer_in_sek_"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_entity__measure_median_gesprächsdauer_in_sek_": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "entity__measure.median_gesprächsdauer_in_sek_": {
+			          "Target": {
+			            "Entity": "entity__measure.median_gesprächsdauer_in_sek_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.median_gesprächsdauer_in_sek_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_median_gesprächsdauer_in_sek_"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_entity__measure_durchschnittl__kampagnenkontakte_je_vorgang": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "entity__measure.durchschnittl__kampagnenkontakte_je_vorgang": {
+			          "Target": {
+			            "Entity": "entity__measure.durchschnittl__kampagnenkontakte_je_vorgang"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.durchschnittl__kampagnenkontakte_je_vorgang"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_durchschnittl__kampagnenkontakte_je_vorgang"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_entity__measure_anteil_mit_früherem_kampagnenkontakt": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "entity__measure.anteil_mit_früherem_kampagnenkontakt": {
+			          "Target": {
+			            "Entity": "entity__measure.anteil_mit_früherem_kampagnenkontakt"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.anteil_mit_früherem_kampagnenkontakt"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_anteil_mit_früherem_kampagnenkontakt"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_entity__measure_vorgänge_ohne_früheren_kampagnenkontakt": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "entity__measure.vorgänge_ohne_früheren_kampagnenkontakt": {
+			          "Target": {
+			            "Entity": "entity__measure.vorgänge_ohne_früheren_kampagnenkontakt"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.vorgänge_ohne_früheren_kampagnenkontakt"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_vorgänge_ohne_früheren_kampagnenkontakt"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_entity__measure_vorgänge_mit_früherem_kampagnenkontakt": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "entity__measure.vorgänge_mit_früherem_kampagnenkontakt": {
+			          "Target": {
+			            "Entity": "entity__measure.vorgänge_mit_früherem_kampagnenkontakt"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.vorgänge_mit_früherem_kampagnenkontakt"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_vorgänge_mit_früherem_kampagnenkontakt"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_entity__measure_abschlussquote": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "entity__measure.abschlussquote": {
+			          "Target": {
+			            "Entity": "entity__measure.abschlussquote"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.abschlussquote"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_abschlussquote"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_entity__measure_vorgänge_ohne_abschluss": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "entity__measure.vorgänge_ohne_abschluss": {
+			          "Target": {
+			            "Entity": "entity__measure.vorgänge_ohne_abschluss"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.vorgänge_ohne_abschluss"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_vorgänge_ohne_abschluss"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_entity__measure_abschlüsse": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "entity__measure.abschlüsse": {
+			          "Target": {
+			            "Entity": "entity__measure.abschlüsse"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.abschlüsse"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_abschlüsse"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_entity__measure_vorgänge": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "entity__measure.vorgänge": {
+			          "Target": {
+			            "Entity": "entity__measure.vorgänge"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.vorgänge"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_vorgänge"
+			        }
+			      ]
+			    },
+			    "dim_kundenprofil_has_kontostandsgruppe": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Kundenprofil"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_kundenprofil": {
+			          "Target": {
+			            "Entity": "dim_kundenprofil"
+			          }
+			        },
+			        "dim_kundenprofil.kontostandsgruppe": {
+			          "Target": {
+			            "Entity": "dim_kundenprofil.kontostandsgruppe"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_kundenprofil"
+			            },
+			            "Object": {
+			              "Role": "dim_kundenprofil.kontostandsgruppe"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_kundenprofils_have_kontostandsgruppes"
+			        }
+			      ]
+			    },
+			    "dim_kundenprofil_has_altersgruppe": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Kundenprofil"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_kundenprofil": {
+			          "Target": {
+			            "Entity": "dim_kundenprofil"
+			          }
+			        },
+			        "dim_kundenprofil.altersgruppe": {
+			          "Target": {
+			            "Entity": "dim_kundenprofil.altersgruppe"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_kundenprofil"
+			            },
+			            "Object": {
+			              "Role": "dim_kundenprofil.altersgruppe"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_kundenprofils_have_altersgruppes"
+			        }
+			      ]
+			    },
+			    "dim_kundenprofil_has_kontaktkanal": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Kundenprofil"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_kundenprofil": {
+			          "Target": {
+			            "Entity": "dim_kundenprofil"
+			          }
+			        },
+			        "dim_kundenprofil.kontaktkanal": {
+			          "Target": {
+			            "Entity": "dim_kundenprofil.kontaktkanal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_kundenprofil"
+			            },
+			            "Object": {
+			              "Role": "dim_kundenprofil.kontaktkanal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_kundenprofils_have_kontaktkanals"
+			        }
+			      ]
+			    },
+			    "dim_kundenprofil_has_privatkredit": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Kundenprofil"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_kundenprofil": {
+			          "Target": {
+			            "Entity": "dim_kundenprofil"
+			          }
+			        },
+			        "dim_kundenprofil.privatkredit": {
+			          "Target": {
+			            "Entity": "dim_kundenprofil.privatkredit"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_kundenprofil"
+			            },
+			            "Object": {
+			              "Role": "dim_kundenprofil.privatkredit"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_kundenprofils_have_privatkredits"
+			        }
+			      ]
+			    },
+			    "dim_kundenprofil_has_wohnungsbaukredit": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Kundenprofil"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_kundenprofil": {
+			          "Target": {
+			            "Entity": "dim_kundenprofil"
+			          }
+			        },
+			        "dim_kundenprofil.wohnungsbaukredit": {
+			          "Target": {
+			            "Entity": "dim_kundenprofil.wohnungsbaukredit"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_kundenprofil"
+			            },
+			            "Object": {
+			              "Role": "dim_kundenprofil.wohnungsbaukredit"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_kundenprofils_have_wohnungsbaukredits"
+			        }
+			      ]
+			    },
+			    "dim_kundenprofil_has_kreditausfallstatus": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Kundenprofil"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_kundenprofil": {
+			          "Target": {
+			            "Entity": "dim_kundenprofil"
+			          }
+			        },
+			        "dim_kundenprofil.kreditausfallstatus": {
+			          "Target": {
+			            "Entity": "dim_kundenprofil.kreditausfallstatus"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_kundenprofil"
+			            },
+			            "Object": {
+			              "Role": "dim_kundenprofil.kreditausfallstatus"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_kundenprofils_have_kreditausfallstatuses"
+			        }
+			      ]
+			    },
+			    "dim_kundenprofil_has_bildungsabschluss": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Kundenprofil"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_kundenprofil": {
+			          "Target": {
+			            "Entity": "dim_kundenprofil"
+			          }
+			        },
+			        "dim_kundenprofil.bildungsabschluss": {
+			          "Target": {
+			            "Entity": "dim_kundenprofil.bildungsabschluss"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_kundenprofil"
+			            },
+			            "Object": {
+			              "Role": "dim_kundenprofil.bildungsabschluss"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_kundenprofils_have_bildungsabschlusses"
+			        }
+			      ]
+			    },
+			    "dim_kundenprofil_has_familienstand": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Kundenprofil"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_kundenprofil": {
+			          "Target": {
+			            "Entity": "dim_kundenprofil"
+			          }
+			        },
+			        "dim_kundenprofil.familienstand": {
+			          "Target": {
+			            "Entity": "dim_kundenprofil.familienstand"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_kundenprofil"
+			            },
+			            "Object": {
+			              "Role": "dim_kundenprofil.familienstand"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_kundenprofils_have_familienstands"
+			        }
+			      ]
+			    },
+			    "dim_kundenprofil_has_beruf": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Kundenprofil"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_kundenprofil": {
+			          "Target": {
+			            "Entity": "dim_kundenprofil"
+			          }
+			        },
+			        "dim_kundenprofil.beruf": {
+			          "Target": {
+			            "Entity": "dim_kundenprofil.beruf"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_kundenprofil"
+			            },
+			            "Object": {
+			              "Role": "dim_kundenprofil.beruf"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_kundenprofils_have_berufs"
+			        }
+			      ]
+			    },
+			    "dim_historie_has_kundenstatus": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Historie"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_historie": {
+			          "Target": {
+			            "Entity": "dim_historie"
+			          }
+			        },
+			        "dim_historie.kundenstatus": {
+			          "Target": {
+			            "Entity": "dim_historie.kundenstatus"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_historie"
+			            },
+			            "Object": {
+			              "Role": "dim_historie.kundenstatus"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_histories_have_kundenstatuses"
+			        }
+			      ]
+			    },
+			    "dim_historie_has_poutcome": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Historie"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_historie": {
+			          "Target": {
+			            "Entity": "dim_historie"
+			          }
+			        },
+			        "dim_historie.poutcome": {
+			          "Target": {
+			            "Entity": "dim_historie.poutcome"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_historie"
+			            },
+			            "Object": {
+			              "Role": "dim_historie.poutcome"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_histories_have_poutcomes"
+			        }
+			      ]
+			    },
+			    "dim_historie_has_previous": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Historie"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_historie": {
+			          "Target": {
+			            "Entity": "dim_historie"
+			          }
+			        },
+			        "dim_historie.previous": {
+			          "Target": {
+			            "Entity": "dim_historie.previous"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_historie"
+			            },
+			            "Object": {
+			              "Role": "dim_historie.previous"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_histories_have_previous"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "dim_historie"
+			            },
+			            "Adjectives": [
+			              {
+			                "previous": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "dim_historie.previous"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "previous_indicates_how_previous_dim_histories_are"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_campaign_grp": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "fact_kampagne.campaign_grp": {
+			          "Target": {
+			            "Entity": "fact_kampagne.campaign_grp"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "fact_kampagne.campaign_grp"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_campaign_grps"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_y": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "fact_kampagne.y": {
+			          "Target": {
+			            "Entity": "fact_kampagne.y"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "fact_kampagne.y"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_y"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_pday": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "fact_kampagne.pday": {
+			          "Target": {
+			            "Entity": "fact_kampagne.pday"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "fact_kampagne.pday"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_pdays"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_campaign": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "fact_kampagne.campaign": {
+			          "Target": {
+			            "Entity": "fact_kampagne.campaign"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "fact_kampagne.campaign"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_campaigns"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_duration": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "fact_kampagne.duration": {
+			          "Target": {
+			            "Entity": "fact_kampagne.duration"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "fact_kampagne.duration"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_durations"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_balance": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "fact_kampagne.balance": {
+			          "Target": {
+			            "Entity": "fact_kampagne.balance"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "fact_kampagne.balance"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_balances"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_age": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "fact_kampagne.age": {
+			          "Target": {
+			            "Entity": "fact_kampagne.age"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "fact_kampagne.age"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_ages"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Adjectives": [
+			              {
+			                "old": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "young": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "fact_kampagne.age"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "age_indicates_how_old_fact_kampagnes_are"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_vorgang_id": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "fact_kampagne.vorgang_id": {
+			          "Target": {
+			            "Entity": "fact_kampagne.vorgang_id"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "fact_kampagne.vorgang_id"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_vorgang_ids"
+			        }
+			      ]
+			    },
+			    "datumstabelle_has_date_hierarchie": {
+			      "Binding": {
+			        "ConceptualEntity": "Datumstabelle"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "datumstabelle": {
+			          "Target": {
+			            "Entity": "datumstabelle"
+			          }
+			        },
+			        "datumstabelle.date_hierarchie": {
+			          "Target": {
+			            "Entity": "datumstabelle.date_hierarchie"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "datumstabelle"
+			            },
+			            "Object": {
+			              "Role": "datumstabelle.date_hierarchie"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datumstabelles_have_date_hierarchies"
+			        }
+			      ]
+			    },
+			    "datumstabelle_has_wochentag": {
+			      "Binding": {
+			        "ConceptualEntity": "Datumstabelle"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "datumstabelle": {
+			          "Target": {
+			            "Entity": "datumstabelle"
+			          }
+			        },
+			        "datumstabelle.wochentag": {
+			          "Target": {
+			            "Entity": "datumstabelle.wochentag"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "datumstabelle"
+			            },
+			            "Object": {
+			              "Role": "datumstabelle.wochentag"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datumstabelles_have_wochentags"
+			        }
+			      ]
+			    },
+			    "datumstabelle_has_quartal": {
+			      "Binding": {
+			        "ConceptualEntity": "Datumstabelle"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "datumstabelle": {
+			          "Target": {
+			            "Entity": "datumstabelle"
+			          }
+			        },
+			        "datumstabelle.quartal": {
+			          "Target": {
+			            "Entity": "datumstabelle.quartal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "datumstabelle"
+			            },
+			            "Object": {
+			              "Role": "datumstabelle.quartal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datumstabelles_have_quartals"
+			        }
+			      ]
+			    },
+			    "datumstabelle_has_jahr_monat": {
+			      "Binding": {
+			        "ConceptualEntity": "Datumstabelle"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "datumstabelle": {
+			          "Target": {
+			            "Entity": "datumstabelle"
+			          }
+			        },
+			        "datumstabelle.jahr_monat": {
+			          "Target": {
+			            "Entity": "datumstabelle.jahr_monat"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "datumstabelle"
+			            },
+			            "Object": {
+			              "Role": "datumstabelle.jahr_monat"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datumstabelles_have_jahr_monats"
+			        }
+			      ]
+			    },
+			    "datumstabelle_has_monat": {
+			      "Binding": {
+			        "ConceptualEntity": "Datumstabelle"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "datumstabelle": {
+			          "Target": {
+			            "Entity": "datumstabelle"
+			          }
+			        },
+			        "datumstabelle.monat": {
+			          "Target": {
+			            "Entity": "datumstabelle.monat"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "datumstabelle"
+			            },
+			            "Object": {
+			              "Role": "datumstabelle.monat"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datumstabelles_have_monats"
+			        }
+			      ]
+			    },
+			    "datumstabelle_has_jahr": {
+			      "Binding": {
+			        "ConceptualEntity": "Datumstabelle"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "datumstabelle": {
+			          "Target": {
+			            "Entity": "datumstabelle"
+			          }
+			        },
+			        "datumstabelle.jahr": {
+			          "Target": {
+			            "Entity": "datumstabelle.jahr"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "datumstabelle"
+			            },
+			            "Object": {
+			              "Role": "datumstabelle.jahr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datumstabelles_have_jahrs"
+			        }
+			      ]
+			    },
+			    "datumstabelle_has_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Datumstabelle"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "datumstabelle": {
+			          "Target": {
+			            "Entity": "datumstabelle"
+			          }
+			        },
+			        "datumstabelle.date": {
+			          "Target": {
+			            "Entity": "datumstabelle.date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "datumstabelle"
+			            },
+			            "Object": {
+			              "Role": "datumstabelle.date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datumstabelles_have_dates"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_dim_kundenprofil": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "dim_kundenprofil": {
+			          "Target": {
+			            "Entity": "dim_kundenprofil"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "dim_kundenprofil"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_dim_kundenprofils"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_kundenprofil"
+			            },
+			            "Object": {
+			              "Role": "fact_kampagne"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_kundenprofils_have_fact_kampagnes"
+			        }
+			      ]
+			    },
+			    "fact_kampagne_has_datumstabelle": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Kampagne"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_kampagne": {
+			          "Target": {
+			            "Entity": "fact_kampagne"
+			          }
+			        },
+			        "datumstabelle": {
+			          "Target": {
+			            "Entity": "datumstabelle"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_kampagne"
+			            },
+			            "Object": {
+			              "Role": "datumstabelle"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_kampagnes_have_datumstabelles"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "datumstabelle"
+			            },
+			            "Object": {
+			              "Role": "fact_kampagne"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datumstabelles_have_fact_kampagnes"
+			        }
+			      ]
+			    },
+			    "datumstabelle_date_hierarchie_has_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Datumstabelle"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "datumstabelle.date_hierarchie": {
+			          "Target": {
+			            "Entity": "datumstabelle.date_hierarchie"
+			          }
+			        },
+			        "datumstabelle.date_hierarchie.date": {
+			          "Target": {
+			            "Entity": "datumstabelle.date_hierarchie.date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "datumstabelle.date_hierarchie"
+			            },
+			            "Object": {
+			              "Role": "datumstabelle.date_hierarchie.date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "date_hierarchies_have_dates"
+			        }
+			      ]
+			    },
+			    "datumstabelle_date_hierarchie_has_jahr": {
+			      "Binding": {
+			        "ConceptualEntity": "Datumstabelle"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "datumstabelle.date_hierarchie": {
+			          "Target": {
+			            "Entity": "datumstabelle.date_hierarchie"
+			          }
+			        },
+			        "datumstabelle.date_hierarchie.jahr": {
+			          "Target": {
+			            "Entity": "datumstabelle.date_hierarchie.jahr"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "datumstabelle.date_hierarchie"
+			            },
+			            "Object": {
+			              "Role": "datumstabelle.date_hierarchie.jahr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "date_hierarchies_have_jahrs"
+			        }
+			      ]
+			    },
+			    "datumstabelle_date_hierarchie_has_monat": {
+			      "Binding": {
+			        "ConceptualEntity": "Datumstabelle"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "datumstabelle.date_hierarchie": {
+			          "Target": {
+			            "Entity": "datumstabelle.date_hierarchie"
+			          }
+			        },
+			        "datumstabelle.date_hierarchie.monat": {
+			          "Target": {
+			            "Entity": "datumstabelle.date_hierarchie.monat"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "datumstabelle.date_hierarchie"
+			            },
+			            "Object": {
+			              "Role": "datumstabelle.date_hierarchie.monat"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "date_hierarchies_have_monats"
+			        }
+			      ]
+			    },
+			    "datumstabelle_date_hierarchie_has_wochentag": {
+			      "Binding": {
+			        "ConceptualEntity": "Datumstabelle"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "datumstabelle.date_hierarchie": {
+			          "Target": {
+			            "Entity": "datumstabelle.date_hierarchie"
+			          }
+			        },
+			        "datumstabelle.date_hierarchie.wochentag": {
+			          "Target": {
+			            "Entity": "datumstabelle.date_hierarchie.wochentag"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "datumstabelle.date_hierarchie"
+			            },
+			            "Object": {
+			              "Role": "datumstabelle.date_hierarchie.wochentag"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "date_hierarchies_have_wochentags"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

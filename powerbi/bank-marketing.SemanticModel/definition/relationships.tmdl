@@ -1,0 +1,12 @@
+relationship AutoDetected_eed7f1aa-9cab-4c8e-b088-5dd7186d5172
+	fromColumn: Fact_Kampagne.historie_id
+	toColumn: Dim_Historie.historie_id
+
+relationship AutoDetected_44abd8d9-cc93-4514-8114-15d8c0358bda
+	fromColumn: Fact_Kampagne.Kundenprofil_id
+	toColumn: Dim_Kundenprofil.kundenprofil_id
+
+relationship 1afa5e76-e655-9a15-4796-af3dc9e0ff42
+	fromColumn: Fact_Kampagne.date
+	toColumn: Datumstabelle.Date
+

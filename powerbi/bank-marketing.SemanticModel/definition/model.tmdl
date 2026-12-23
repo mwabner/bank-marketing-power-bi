@@ -1,0 +1,24 @@
+model Model
+	culture: de-DE
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: de-DE
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["bank_aufbereitet_original","Fact_Kampagne","Dim_Historie","Dim_Kundenprofil","_Measures","Dim_Uebersetzung_Historie"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Datumstabelle
+ref table Fact_Kampagne
+ref table Dim_Historie
+ref table Dim_Kundenprofil
+ref table _Measures
+ref table 'Merkmal auswählen'
+
+ref cultureInfo de-DE
+

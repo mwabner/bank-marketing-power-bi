@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "IHK_Abschlussarbeit_07.12.2026_neuste Version_pbip"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "bbaac203-62a4-4c65-9462-ccd2677af3f6"
+  }
+}

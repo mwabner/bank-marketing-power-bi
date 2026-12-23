@@ -1,0 +1,121 @@
+table Datumstabelle
+	lineageTag: 7d24e3ed-ec62-4ead-9854-24fba65c9f31
+	dataCategory: Time
+
+	column Date
+		isKey
+		formatString: dd.mm.yy
+		lineageTag: 15d849df-9b47-408f-8ca2-585e6ad1182c
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+	column Jahr
+		formatString: 0
+		lineageTag: 01bf2a0b-5792-446d-9246-561029af5fae
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Jahr]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Monat
+		lineageTag: 4aaec323-a6ea-4406-9e97-836da77af0ae
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Monat]
+		sortByColumn: Monatsnr
+
+		annotation SummarizationSetBy = Automatic
+
+	column Monatsnr
+		isHidden
+		formatString: 0
+		lineageTag: 7bc1adbb-0685-4805-b483-3e5eed639474
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Monatsnr]
+
+		annotation SummarizationSetBy = Automatic
+
+	column JahrMonat
+		lineageTag: cf68ab71-1b97-4006-a6bf-2aea8b514b02
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [JahrMonat]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quartal
+		lineageTag: ccc66a61-b1b5-4502-b1d7-4e2c4e5dc56f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Quartal]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Wochentag
+		lineageTag: 1801b2a1-cba2-497e-8e87-a07aa5fdb070
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Wochentag]
+		sortByColumn: Wochentagsnr
+
+		annotation SummarizationSetBy = Automatic
+
+	column Wochentagsnr
+		isHidden
+		formatString: 0
+		lineageTag: 0006bc65-be3f-4f97-8687-036562d29e47
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Wochentagsnr]
+
+		annotation SummarizationSetBy = Automatic
+
+	hierarchy 'Date Hierarchie'
+		lineageTag: ee62e45d-b182-4171-9ba3-e2b552916c99
+
+		level Date
+			lineageTag: 7bdd0e84-5d55-4038-904e-8d08aae1a3cc
+			column: Date
+
+		level Jahr
+			lineageTag: 141ec298-cbbd-4128-bae4-934abad1c0d3
+			column: Jahr
+
+		level Monat
+			lineageTag: 9b5dcb27-3016-48bc-a2d0-9923bbc39329
+			column: Monat
+
+		level Wochentag
+			lineageTag: a4411a5c-3885-4369-95d7-adaa631067f3
+			column: Wochentag
+
+	partition Datumstabelle = calculated
+		mode: import
+		source =
+				
+				VAR MinYear = YEAR(MIN(Fact_Kampagne[date]))
+				VAR MaxYear = YEAR(MAX(Fact_Kampagne[date]))
+				RETURN
+				ADDCOLUMNS(
+				    CALENDAR(
+				        DATE(MinYear, 1, 1),
+				        DATE(MaxYear, 12, 31)
+				    ),
+				    "Jahr", YEAR([Date]),
+				    "Monat", FORMAT([Date], "MMMM"),
+				    "Monatsnr", MONTH([Date]),
+				    "JahrMonat", FORMAT([Date], "YYYY-MM"),
+				    "Quartal", "Q" & FORMAT([Date], "Q"),
+				    "Wochentag", FORMAT([Date], "dddd"),
+				    "Wochentagsnr", WEEKDAY([Date], 2) -- 1 = Montag, 7 = Sonntag
+				)
+
+	annotation PBI_Id = e501f6f0a5c341e098777b11a17eb707
+
