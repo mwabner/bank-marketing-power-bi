@@ -83,7 +83,7 @@ Das Projekt entstand in einem vierköpfigen Team; alle Projektschritte haben wir
 | [`dokumentation/Dokumentation-IHK-Projekt.pdf`](dokumentation/Dokumentation-IHK-Projekt.pdf) | Projektdokumentation, 30 Seiten |
 | [`praesentation/Abschlusspraesentation-Bank-Marketing.pptx`](praesentation/Abschlusspraesentation-Bank-Marketing.pptx) | Abschlusspräsentation |
 
-Das Power-BI-Projekt erwartet die Excel-Datei unter `C:\IHK_Abschlussprojekt\Daten\`. Zum Aktualisieren in Power Query unter *Datenquelleneinstellungen* auf `daten/` umstellen; ohne Aktualisierung zeigt die `.pbix` die importierten Daten.
+Power BI und KNIME erwarten die Excel-Datei unter `C:\IHK_Abschlussprojekt\Daten\`. Im KNIME-Workflow liegt eine Kopie bereits bei: im Knoten *Excel Reader* den Pfad auf „Relative to → Current workflow data area“ und `bank-full-with-year-aufbereitet.xlsx` umstellen. Zum Aktualisieren in Power Query unter *Datenquelleneinstellungen* auf `daten/` umstellen; ohne Aktualisierung zeigt die `.pbix` die importierten Daten.
 
 ## Datenquelle und Lizenz
 
